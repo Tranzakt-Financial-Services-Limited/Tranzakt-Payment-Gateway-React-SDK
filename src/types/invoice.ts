@@ -18,8 +18,6 @@ export interface InvoiceBeneficiary {
 
 export interface CreateInvoiceProps {
   collectionId: string;
-  /** @deprecated The invoice title is taken from the collection name. This field is ignored. */
-  title?: string;
   payerName: string;
   payerEmail: string;
   payerPhoneNumber: string;
