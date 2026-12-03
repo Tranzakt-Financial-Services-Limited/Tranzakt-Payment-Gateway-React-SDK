@@ -28,13 +28,14 @@ Creates a new payment invoice for a collection. Supports both fixed and variable
 
 ```typescript
 // Create a new invoice
+// The invoice title is taken from the collection's name. `title` is no longer
+// part of the request. Sending it does no harm, it is ignored.
 const response = await tranzakt.createInvoice({
   // Required parameters
   collectionId: "37a71e2e-ed54-4e46-a3a9-47a211c352ea",
   payerEmail: "john.doe@example.com",
   payerName: "John Doe",
   payerPhoneNumber: "07078955432",
-  title: "Checkout Invoice",
 
   // Optional parameters (some may be required based on collection settings)
   amount: 40000, // Required if collection has no fixed amount

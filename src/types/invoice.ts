@@ -18,7 +18,6 @@ export interface InvoiceBeneficiary {
 
 export interface CreateInvoiceProps {
   collectionId: string;
-  title: string;
   payerName: string;
   payerEmail: string;
   payerPhoneNumber: string;
